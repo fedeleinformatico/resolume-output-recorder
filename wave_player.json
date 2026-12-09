@@ -1,0 +1,19 @@
+{
+  "_nota": "Player Waves System ID-AL VP320/VP330 (datasheet): contenitori .mp4/.mkv/.mov; H.264 High@L5.1 fino a 1080p60 e 4K30; H.265 Main10@L5.1 e VP9 fino a 4K60. Bitrate massimo NON indicato: da provare sul player. EVP380: stessi codec secondo fonti non ufficiali, da verificare. null = come il master. Il contenitore lo decide l'estensione del file di uscita. Questo preset: H.264, valido fino a 1080p60 o 4K30.",
+  "vcodec": "libx264",
+  "profile": "high",
+  "pix_fmt": "yuv420p",
+  "width": null,
+  "height": null,
+  "fps": null,
+  "bitrate": null,
+  "bufsize": null,
+  "crf": 16,
+  "gop": null,
+  "extra_args": [
+    "-level",
+    "5.1",
+    "-movflags",
+    "+faststart"
+  ]
+}
