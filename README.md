@@ -28,10 +28,10 @@ run on a standalone media player or to archive.
 | Syphon from Arena 7.16 (Mac) | tested: 1920×1080, upright, correct colours |
 | Windows exe (CLI, codecs, transcode) | tested with the TEST signal |
 | Windows exe GUI on screen | **not yet tested** |
-| Spout (Windows) | works with a test sender; with Arena itself it **doesn't connect yet**, cause under investigation |
-| NDI (Mac and Windows) | clean 50 fps with a test sender; with Arena **not yet tested** |
+| Spout from Arena (Windows) | tested |
+| NDI from Arena (Windows) | tested; clean 50 fps also with a test sender on Mac and Windows |
 
-Reports from Windows users are especially welcome.
+Reports from other setups (GPUs, Arena versions, resolutions) are welcome.
 
 ## Install
 
@@ -162,8 +162,7 @@ Python 3.11+, FFmpeg, and: `numpy`, `SpoutGL` (Windows) or `syphon-python`
 ## Contributing
 
 Issues and pull requests welcome, in English or Italian — especially test
-results with Arena on Windows (Spout) and over NDI, and presets for other
-media players.
+results on other setups and presets for other media players.
 
 ## License
 

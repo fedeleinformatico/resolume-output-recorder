@@ -19,8 +19,8 @@ Record interno della 7.16 non fa. Arena non viene modificato né aggiornato.
 | Ricezione Syphon da Arena 7.16 (Mac) | provata: 1920x1080, immagine dritta, colori corretti |
 | Exe Windows (creati sul Dell): riga di comando, codec e transcode | provati con il segnale TEST |
 | GUI dell'exe Windows a schermo | **da provare** |
-| Ricezione Spout (Windows) | provata con un sender di prova; con Arena vera **non si collega**, causa da chiarire |
-| Ricezione NDI (Mac e Windows) | provata con un sender di prova: 50 fps puliti; con Arena **da provare** |
+| Ricezione Spout da Arena (Windows) | provata |
+| Ricezione NDI da Arena (Windows) | provata; 50 fps puliti anche con un sender di prova su Mac e Windows |
 
 ## Installazione
 
