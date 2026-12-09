@@ -104,6 +104,13 @@ subito. STOP durante il conto annulla senza scrivere file. Da riga di comando:
 
 L'audio non viene registrato.
 
+La GUI spiega a cosa serve ogni codec e i suggerimenti cambiano di conseguenza:
+
+<p>
+  <img src="docs/codec-prores.png" alt="ProRes 422 HQ" width="49%">
+  <img src="docs/codec-h264.png" alt="H.264" width="49%">
+</p>
+
 ### Contatori
 
 - **dup**: frame ripetuti perché Arena non ne ha mandato uno nuovo in tempo

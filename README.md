@@ -112,6 +112,13 @@ it, an existing file is never touched). `Ctrl+C` stops and closes the file.
 
 Audio is not recorded.
 
+The GUI shows what each codec is for, and the hints panel adapts to it:
+
+<p>
+  <img src="docs/codec-prores.png" alt="ProRes 422 HQ" width="49%">
+  <img src="docs/codec-h264.png" alt="H.264" width="49%">
+</p>
+
 ### Counters
 
 - **dup**: frames repeated because Arena didn't send a new one in time
