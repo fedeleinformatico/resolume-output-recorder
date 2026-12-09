@@ -12,6 +12,8 @@ updated.
 - Lossless master first, then a single transcode for playback devices
   (`transcode_wave.py`)
 
+![Arena Recorder receiving Arena's output over NDI](docs/screenshot.png)
+
 Typical use: you've built a show in Arena for an LED wall or projection
 mapping and need a playback file of exactly what the output screen shows, to
 run on a standalone media player or to archive.

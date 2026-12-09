@@ -10,6 +10,8 @@ Record interno della 7.16 non fa. Arena non viene modificato né aggiornato.
 - GUI (`arena_rec_gui.py`) e riga di comando (`arena_rec.py`), stesso motore
 - Master senza perdita, poi un solo transcode per i player (`transcode_wave.py`)
 
+![Arena Recorder che riceve l'uscita di Arena via NDI](docs/screenshot.png)
+
 ## Stato delle prove
 
 | Cosa | Stato |
